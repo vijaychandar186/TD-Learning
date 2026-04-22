@@ -1,0 +1,11 @@
+ipywidgets
+matplotlib
+pandas
+torch
+torchvision
+tqdm
+pillow
+fonttools
+filelock
+Pygments
+numpy
